@@ -6,3 +6,6 @@ employees = [
 def display_employees():
     for emp in employees:
         print(emp)
+
+def add_employee(employees, emp):
+    employees.append(emp)
